@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Paste Helper</title>
+  <rect width="32" height="32" rx="7" fill="#123148"/>
+  <rect x="5" y="6" width="22" height="22" rx="3" fill="#faf2de"/>
+  <rect x="10" y="3" width="12" height="6" rx="2" fill="#56c7ab"/>
+  <path d="M9 13H23M9 18H16M9 23H13" stroke="#123148" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="23" cy="23" r="8" fill="#087d69"/>
+  <path d="M19 23L22 26L27 20" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
